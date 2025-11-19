@@ -1,0 +1,7 @@
+123##6##9#ABCDEFGHI#
+#bcdefghij##bcdefghi
+#####XXXXXabcdefghij
+####################
+####################
+ABCDEFGHIJKLMNOPQRST
+ABCDEFGHIJ678
